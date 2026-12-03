@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//print numbers in righht angle triangle using pattern programming
 int main()
 {
     int i, j;
