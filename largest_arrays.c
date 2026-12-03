@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+calculate largest of three in arrays
 int main()
 {
     int a[5], i, max;
