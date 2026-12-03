@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//prime number using function
 int checkPrime(int n)
 {
     int i;
