@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <ctype.h>
-
+// count number of vowels and consonants
 int main()
 {
     char str[100];
