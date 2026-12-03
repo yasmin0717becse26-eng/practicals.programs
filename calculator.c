@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+// Basic calculator using switch
 int main()
 {
     int a, b;
