@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+// printing Flloyd pattern 
 int main()
 {
     int i, j, num = 1;
