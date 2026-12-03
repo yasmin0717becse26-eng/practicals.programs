@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//factorial of any number 
 int main()
 {
     int n, i;
