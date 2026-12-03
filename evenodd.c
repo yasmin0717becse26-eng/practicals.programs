@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+// Check whether a number is even or odd
 int main()
 {
     int n;
