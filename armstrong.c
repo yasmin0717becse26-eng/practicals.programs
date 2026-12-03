@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <math.h>
-
+//check whether a number is armstrong or not
 int main()
 {
     int n, temp, rem, count = 0;
