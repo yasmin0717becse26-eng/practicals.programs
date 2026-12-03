@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+// continue , break and goto statement
 int main()
 {
     int i;
