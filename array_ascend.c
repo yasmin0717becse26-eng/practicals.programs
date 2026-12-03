@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+// sort array in ascending order
 int main()
 {
     int a[100], n, i, j, temp;
