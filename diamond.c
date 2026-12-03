@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+// print Diamond pattern
 int main()
 {
     int i, j;
