@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//calculate product of numbers
 int main()
 {
     int a, b;
