@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//check alphabet is vowel or consonant using switch
 int main()
 {
     char ch;
