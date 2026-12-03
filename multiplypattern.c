@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+// print multiply pattern using pattern programming
 int main()
 {
     int i, j;
