@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//calculate numbers
 int main()
 {
     int a, b;
