@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//calculate the largest of three numbers
 int main()
 {
     int a, b;
