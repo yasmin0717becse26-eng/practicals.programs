@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//basic array to print five elements
 int main()
 {
     int a[5], i;
