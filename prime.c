@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//check whether a number is a prime number
 int main()
 {
     int n, i, count = 0;
