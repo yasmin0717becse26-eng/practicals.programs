@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//code for printing inverted triangle
 int main()
 {
     int i, j;
