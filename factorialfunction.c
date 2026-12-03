@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//Calculate factorial using functions
 int factorial(int n)
 {
     int fact = 1, i;
