@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+// calculate greatest common divisor
 int main()
 {
     int a, b, i, gcd = 1;
