@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//Pallindrome
 int main()
 {
     int n, temp, rem, reverse = 0;
