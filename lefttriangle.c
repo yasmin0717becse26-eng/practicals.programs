@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+// print the left triangle using pattern programming
 int main()
 {
     int i, j;
