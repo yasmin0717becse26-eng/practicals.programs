@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+//print pyramid pattern
 int main()
 {
     int i, j, space;
